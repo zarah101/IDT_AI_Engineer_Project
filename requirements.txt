@@ -1,0 +1,9 @@
+anthropic
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+python-dotenv
