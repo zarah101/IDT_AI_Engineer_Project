@@ -1,7 +1,7 @@
 # Different from the other .py files, while they were pure python scripts this file creates an HTTP server
 
-
-from contextlib import asynccontextmanafrom contextlib import asynccontextmanager
+from contextlib import asynccontextmanager
+from typing import Optional
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
@@ -23,7 +23,8 @@ class AskResponse(BaseModel):
     latency: dict
 
 #initialize agent
-agent: Agent | None = None
+from typing import Optional
+agent: Optional[Agent] = None
 
 #opening routine - loads docs, chunks, builds agent - yield signals startup is done
 @asynccontextmanager
